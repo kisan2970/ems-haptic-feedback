@@ -1,0 +1,471 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1840" height="1150" viewBox="0 0 1840 1150">
+<defs><filter id="sh" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-opacity="0.25"/></filter></defs>
+<rect width="1840" height="1150" fill="#e9e6df"/>
+<text x="40" y="48" font-size="27" text-anchor="start" fill="#222" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">LED 시험 배선 — 우노 5V 사용 (TENS 리드선은 빼고)</text>
+<text x="40" y="78" font-size="15" text-anchor="start" fill="#555" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" >간소화판 v2.2 브레드보드의 왼쪽 1~28열 확대. 흐린 부품은 이미 꽂혀 있는 것, 진한 선이 이번에 새로 꽂는 것.</text>
+<rect x="210" y="380" width="917" height="560" rx="14" fill="#f7f5ef" stroke="#cfc9bb" stroke-width="2" filter="url(#sh)"/>
+<rect x="220" y="695" width="897" height="18" rx="4" fill="#dcd6c8"/>
+<line x1="222" y1="403" x2="1115" y2="403" stroke="#d62728" stroke-width="3"/>
+<line x1="222" y1="472" x2="1115" y2="472" stroke="#2f6fd6" stroke-width="3"/>
+<text x="228" y="425" font-size="18" text-anchor="middle" fill="#d62728" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">+</text>
+<text x="228" y="461" font-size="18" text-anchor="middle" fill="#2f6fd6" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">−</text>
+<rect x="732" y="490" width="338" height="200" rx="8" fill="#ff8a3d1f" stroke="#ee7a1d" stroke-width="2" stroke-dasharray="6,4"/>
+<rect x="245" y="505" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="245" y="545" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="245" y="585" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="245" y="625" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="245" y="665" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="245" y="735" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="245" y="775" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="245" y="815" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="245" y="855" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="245" y="895" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<text x="250" y="492" font-size="11" text-anchor="middle" fill="#8a8473" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" >1</text>
+<rect x="276" y="505" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="276" y="545" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="276" y="585" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="276" y="625" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="276" y="665" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="276" y="735" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="276" y="775" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="276" y="815" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="276" y="855" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="276" y="895" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="276" y="415" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="276" y="450" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="307" y="505" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="307" y="545" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="307" y="585" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="307" y="625" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="307" y="665" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="307" y="735" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="307" y="775" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="307" y="815" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="307" y="855" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="307" y="895" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="307" y="415" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="307" y="450" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<text x="312" y="492" font-size="11" text-anchor="middle" fill="#8a8473" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">3</text>
+<rect x="338" y="505" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="338" y="545" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="338" y="585" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="338" y="625" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="338" y="665" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="338" y="735" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="338" y="775" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="338" y="815" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="338" y="855" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="338" y="895" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="338" y="415" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="338" y="450" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="369" y="505" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="369" y="545" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="369" y="585" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="369" y="625" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="369" y="665" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="369" y="735" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="369" y="775" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="369" y="815" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="369" y="855" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="369" y="895" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="369" y="415" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="369" y="450" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<text x="374" y="492" font-size="11" text-anchor="middle" fill="#8a8473" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">5</text>
+<rect x="400" y="505" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="400" y="545" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="400" y="585" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="400" y="625" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="400" y="665" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="400" y="735" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="400" y="775" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="400" y="815" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="400" y="855" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="400" y="895" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="400" y="415" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="400" y="450" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="431" y="505" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="431" y="545" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="431" y="585" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="431" y="625" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="431" y="665" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="431" y="735" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="431" y="775" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="431" y="815" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="431" y="855" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="431" y="895" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="462" y="505" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="462" y="545" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="462" y="585" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="462" y="625" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="462" y="665" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="462" y="735" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="462" y="775" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="462" y="815" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="462" y="855" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="462" y="895" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="462" y="415" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="462" y="450" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="493" y="505" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="493" y="545" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="493" y="585" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="493" y="625" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="493" y="665" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="493" y="735" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="493" y="775" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="493" y="815" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="493" y="855" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="493" y="895" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="493" y="415" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="493" y="450" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="524" y="505" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="524" y="545" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="524" y="585" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="524" y="625" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="524" y="665" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="524" y="735" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="524" y="775" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="524" y="815" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="524" y="855" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="524" y="895" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="524" y="415" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="524" y="450" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<text x="529" y="492" font-size="11" text-anchor="middle" fill="#8a8473" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" >10</text>
+<rect x="555" y="505" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="555" y="545" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="555" y="585" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="555" y="625" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="555" y="665" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="555" y="735" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="555" y="775" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="555" y="815" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="555" y="855" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="555" y="895" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="555" y="415" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="555" y="450" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="586" y="505" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="586" y="545" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="586" y="585" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="586" y="625" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="586" y="665" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="586" y="735" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="586" y="775" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="586" y="815" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="586" y="855" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="586" y="895" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="586" y="415" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="586" y="450" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="617" y="505" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="617" y="545" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="617" y="585" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="617" y="625" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="617" y="665" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="617" y="735" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="617" y="775" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="617" y="815" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="617" y="855" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="617" y="895" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="648" y="505" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="648" y="545" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="648" y="585" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="648" y="625" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="648" y="665" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="648" y="735" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="648" y="775" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="648" y="815" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="648" y="855" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="648" y="895" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="648" y="415" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="648" y="450" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="679" y="505" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="679" y="545" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="679" y="585" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="679" y="625" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="679" y="665" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="679" y="735" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="679" y="775" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="679" y="815" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="679" y="855" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="679" y="895" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="679" y="415" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="679" y="450" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<text x="684" y="492" font-size="11" text-anchor="middle" fill="#8a8473" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" >15</text>
+<rect x="710" y="505" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="710" y="545" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="710" y="585" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="710" y="625" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="710" y="665" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="710" y="735" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="710" y="775" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="710" y="815" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="710" y="855" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="710" y="895" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="710" y="415" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="710" y="450" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="741" y="505" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="741" y="545" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="741" y="585" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="741" y="625" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="741" y="665" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="741" y="735" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="741" y="775" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="741" y="815" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="741" y="855" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="741" y="895" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="741" y="415" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="741" y="450" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="772" y="505" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="772" y="545" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="772" y="585" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="772" y="625" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="772" y="665" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="772" y="735" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="772" y="775" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="772" y="815" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="772" y="855" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="772" y="895" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="772" y="415" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="772" y="450" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="803" y="505" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="803" y="545" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="803" y="585" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="803" y="625" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="803" y="665" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="803" y="735" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="803" y="775" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="803" y="815" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="803" y="855" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="803" y="895" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="834" y="505" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="834" y="545" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="834" y="585" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="834" y="625" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="834" y="665" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="834" y="735" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="834" y="775" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="834" y="815" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="834" y="855" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="834" y="895" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="834" y="415" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="834" y="450" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<text x="839" y="930" font-size="11" text-anchor="middle" fill="#8a8473" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" >20</text>
+<rect x="865" y="505" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="865" y="545" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="865" y="585" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="865" y="625" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="865" y="665" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="865" y="735" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="865" y="775" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="865" y="815" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="865" y="855" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="865" y="895" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="865" y="415" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="865" y="450" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<text x="870" y="930" font-size="11" text-anchor="middle" fill="#8a8473" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">21</text>
+<rect x="896" y="505" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="896" y="545" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="896" y="585" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="896" y="625" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="896" y="665" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="896" y="735" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="896" y="775" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="896" y="815" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="896" y="855" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="896" y="895" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="896" y="415" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="896" y="450" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="927" y="505" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="927" y="545" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="927" y="585" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="927" y="625" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="927" y="665" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="927" y="735" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="927" y="775" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="927" y="815" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="927" y="855" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="927" y="895" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="927" y="415" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="927" y="450" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="958" y="505" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="958" y="545" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="958" y="585" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="958" y="625" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="958" y="665" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="958" y="735" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="958" y="775" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="958" y="815" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="958" y="855" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="958" y="895" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="958" y="415" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="958" y="450" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="989" y="505" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="989" y="545" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="989" y="585" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="989" y="625" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="989" y="665" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="989" y="735" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="989" y="775" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="989" y="815" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="989" y="855" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="989" y="895" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<text x="994" y="930" font-size="11" text-anchor="middle" fill="#8a8473" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" >25</text>
+<rect x="1020" y="505" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="1020" y="545" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="1020" y="585" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="1020" y="625" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="1020" y="665" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="1020" y="735" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="1020" y="775" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="1020" y="815" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="1020" y="855" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="1020" y="895" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="1020" y="415" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="1020" y="450" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<text x="1025" y="930" font-size="11" text-anchor="middle" fill="#8a8473" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">26</text>
+<rect x="1051" y="505" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="1051" y="545" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="1051" y="585" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="1051" y="625" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="1051" y="665" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="1051" y="735" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="1051" y="775" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="1051" y="815" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="1051" y="855" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="1051" y="895" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="1051" y="415" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="1051" y="450" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="1082" y="505" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="1082" y="545" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="1082" y="585" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="1082" y="625" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="1082" y="665" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="1082" y="735" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="1082" y="775" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="1082" y="815" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="1082" y="855" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="1082" y="895" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="1082" y="415" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="1082" y="450" width="10" height="10" rx="2" fill="#3b3b3b" stroke="#9b9586"/>
+<text x="224" y="514" font-size="12" text-anchor="middle" fill="#8a8473" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" >a</text>
+<text x="224" y="554" font-size="12" text-anchor="middle" fill="#8a8473" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" >b</text>
+<text x="224" y="594" font-size="12" text-anchor="middle" fill="#8a8473" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" >c</text>
+<text x="224" y="634" font-size="12" text-anchor="middle" fill="#8a8473" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" >d</text>
+<text x="224" y="674" font-size="12" text-anchor="middle" fill="#8a8473" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" >e</text>
+<text x="224" y="744" font-size="12" text-anchor="middle" fill="#8a8473" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" >f</text>
+<text x="224" y="784" font-size="12" text-anchor="middle" fill="#8a8473" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" >g</text>
+<text x="224" y="824" font-size="12" text-anchor="middle" fill="#8a8473" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" >h</text>
+<text x="224" y="864" font-size="12" text-anchor="middle" fill="#8a8473" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" >i</text>
+<text x="224" y="904" font-size="12" text-anchor="middle" fill="#8a8473" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" >j</text>
+<g opacity="0.33">
+<path d="M281,420 L281,380 L40,380" fill="none" stroke="#d62728" stroke-width="6"/><path d="M343,455 L343,455 L343,394 L40,394" fill="none" stroke="#222" stroke-width="6"/>
+<rect x="517" y="676" width="117" height="58" rx="3" fill="#1c1c1c"/>
+<rect x="734" y="676" width="55" height="58" rx="3" fill="#1c1c1c"/>
+<rect x="827" y="676" width="55" height="58" rx="3" fill="#1c1c1c"/>
+<rect x="1013" y="676" width="55" height="58" rx="3" fill="#1c1c1c"/>
+<line x1="746" y1="550" x2="839" y2="550" stroke="#999" stroke-width="3"/><rect x="772.5" y="542" width="40" height="16" rx="7" fill="#8ec2e6" stroke="#4f7fa3"/>
+<line x1="932" y1="550" x2="1025" y2="550" stroke="#999" stroke-width="3"/><rect x="958.5" y="542" width="40" height="16" rx="7" fill="#8ec2e6" stroke="#4f7fa3"/>
+<line x1="777" y1="590" x2="839" y2="590" stroke="#ee7a1d" stroke-width="5" stroke-linecap="round"/>
+<line x1="746" y1="510" x2="932" y2="510" stroke="#ee7a1d" stroke-width="5" stroke-linecap="round"/>
+<line x1="932" y1="590" x2="1056" y2="590" stroke="#ee7a1d" stroke-width="5" stroke-linecap="round"/>
+<line x1="715" y1="820" x2="839" y2="820" stroke="#8e44ad" stroke-width="5" stroke-linecap="round"/>
+<line x1="932" y1="820" x2="870" y2="820" stroke="#8e44ad" stroke-width="5" stroke-linecap="round"/>
+</g>
+<text x="575.5" y="709" font-size="12" text-anchor="middle" fill="#444" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">555</text>
+<text x="761.5" y="709" font-size="11" text-anchor="middle" fill="#7a3d0a" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">LA</text>
+<text x="854.5" y="709" font-size="11" text-anchor="middle" fill="#7a3d0a" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">게이팅</text>
+<text x="1040.5" y="709" font-size="11" text-anchor="middle" fill="#7a3d0a" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">LB</text>
+<rect x="32" y="352.5" width="201.38000000000002" height="22.5" rx="6" fill="#fffdf5" stroke="#888" stroke-width="1.4" opacity="0.97"/>
+<text x="40" y="368" font-size="11.5" text-anchor="start" fill="#888" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">우노 5V · GND (이미 꽂혀 있음)</text>
+<rect x="825.6800000000001" y="619" width="150.64" height="23" rx="6" fill="#fffdf5" stroke="#c4560f" stroke-width="1.4" opacity="0.97"/>
+<text x="901.0" y="635" font-size="12" text-anchor="middle" fill="#c4560f" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">주황 점선 = TENS 구역</text>
+<text x="668.5" y="970" font-size="13" text-anchor="middle" fill="#7d5a8c" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">아래쪽 f~j와 나머지 부품은 그대로 둔다</text>
+<path d="M374,455 L374,300 L1025,300 L1025,510" fill="none" stroke="#00000045" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M374,455 L374,300 L1025,300 L1025,510" fill="none" stroke="#222" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M312,420 L312,215 L420,215" fill="none" stroke="#00000045" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M312,420 L312,215 L420,215" fill="none" stroke="#d62728" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M540,215 L706,215" fill="none" stroke="#00000045" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M540,215 L706,215" fill="none" stroke="#d62728" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M774,215 L870,215 L870,510" fill="none" stroke="#00000045" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M774,215 L870,215 L870,510" fill="none" stroke="#e67e22" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="306" y="414" width="12" height="12" rx="2" fill="#ccc" stroke="#555"/>
+<rect x="368" y="449" width="12" height="12" rx="2" fill="#ccc" stroke="#555"/>
+<rect x="864" y="504" width="12" height="12" rx="2" fill="#ccc" stroke="#555"/>
+<rect x="1019" y="504" width="12" height="12" rx="2" fill="#ccc" stroke="#555"/>
+<circle cx="312" cy="420" r="15" fill="none" stroke="#d62728" stroke-width="3.5"/>
+<circle cx="374" cy="455" r="15" fill="none" stroke="#2f6fd6" stroke-width="3.5"/>
+<circle cx="870" cy="510" r="15" fill="none" stroke="#c4560f" stroke-width="3.5"/>
+<circle cx="1025" cy="510" r="15" fill="none" stroke="#c4560f" stroke-width="3.5"/>
+<line x1="420" y1="215" x2="540" y2="215" stroke="#a9a9a9" stroke-width="3.5"/>
+<rect x="444.0" y="202" width="72" height="26" rx="12" fill="#8ec2e6" stroke="#4f7fa3" stroke-width="1.6"/>
+<rect x="453.0" y="202" width="4" height="26" fill="#f08a24"/>
+<rect x="464.0" y="202" width="4" height="26" fill="#f08a24"/>
+<rect x="475.0" y="202" width="4" height="26" fill="#111"/>
+<rect x="486.0" y="202" width="4" height="26" fill="#111"/>
+<rect x="497.0" y="202" width="4" height="26" fill="#7b4a1e"/>
+<rect x="455.76" y="171" width="48.48" height="25" rx="6" fill="#fffdf5" stroke="#12324a" stroke-width="1.4" opacity="0.97"/>
+<text x="480.0" y="189" font-size="14" text-anchor="middle" fill="#12324a" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">330Ω</text>
+<line x1="706" y1="215" x2="726" y2="215" stroke="#aaa" stroke-width="3"/><line x1="754" y1="215" x2="774" y2="215" stroke="#aaa" stroke-width="3"/>
+<circle cx="740" cy="215" r="21" fill="#ff5a4a" stroke="#a11" stroke-width="2.5" filter="url(#sh)"/><circle cx="733" cy="208" r="6" fill="#ffd0c8"/>
+<path d="M731,205 L731,225 L747,215 Z" fill="#fff" opacity="0.85"/><line x1="748" y1="205" x2="748" y2="225" stroke="#fff" stroke-width="3"/>
+<rect x="623.2" y="243" width="86.8" height="23" rx="6" fill="#fffdf5" stroke="#a11" stroke-width="1.4" opacity="0.97"/>
+<text x="702" y="259" font-size="12" text-anchor="end" fill="#a11" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">긴 다리 (+)</text>
+<rect x="770" y="243" width="98.8" height="23" rx="6" fill="#fffdf5" stroke="#a11" stroke-width="1.4" opacity="0.97"/>
+<text x="778" y="259" font-size="12" text-anchor="start" fill="#a11" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">짧은 다리 (−)</text>
+<rect x="719.82" y="161" width="40.36" height="25" rx="6" fill="#fffdf5" stroke="#a11" stroke-width="1.4" opacity="0.97"/>
+<text x="740" y="179" font-size="14" text-anchor="middle" fill="#a11" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">LED</text>
+<rect x="326" y="372.5" width="163.95999999999998" height="24.5" rx="6" fill="#fffdf5" stroke="#d62728" stroke-width="1.4" opacity="0.97"/>
+<text x="334" y="390" font-size="13.5" text-anchor="start" fill="#d62728" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">① 위 + 레일 3열 (5V)</text>
+<rect x="388" y="442.5" width="171.79" height="24.5" rx="6" fill="#fffdf5" stroke="#2f6fd6" stroke-width="1.4" opacity="0.97"/>
+<text x="396" y="460" font-size="13.5" text-anchor="start" fill="#2f6fd6" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">② 위 − 레일 5열 (GND)</text>
+<rect x="805.4" y="466" width="56.6" height="25" rx="6" fill="#fffdf5" stroke="#c4560f" stroke-width="1.4" opacity="0.97"/>
+<text x="854" y="484" font-size="14" text-anchor="end" fill="#c4560f" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">③ a21</text>
+<rect x="1033" y="466" width="56.6" height="25" rx="6" fill="#fffdf5" stroke="#c4560f" stroke-width="1.4" opacity="0.97"/>
+<text x="1041" y="484" font-size="14" text-anchor="start" fill="#c4560f" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">④ a26</text>
+<text x="684" y="288" font-size="13" text-anchor="middle" fill="#222" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">검정 점퍼: 위 − 레일 5열 → a26</text>
+<text x="884" y="255" font-size="13" text-anchor="start" fill="#c4560f" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">주황: LED 짧은 다리 → a21</text>
+<rect x="32" y="111" width="667.04" height="24" rx="6" fill="#fffdf5" stroke="#555" stroke-width="1.4" opacity="0.97"/>
+<text x="40" y="128" font-size="13" text-anchor="start" fill="#555" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">330Ω와 LED는 브레드보드 빈 구멍에 꽂지 않고, 보드 밖 공중에서 선끼리 잇는다 (꼬아 감기 + 테이프)</text>
+<rect x="1157" y="380" width="170" height="120" rx="14" fill="#f7f7f5" stroke="#9a9a9a" stroke-width="2" filter="url(#sh)"/>
+<text x="1242" y="420" font-size="15" text-anchor="middle" fill="#222" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">TENS 7000</text>
+<text x="1242" y="444" font-size="13" text-anchor="middle" fill="#555" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" >전원 OFF</text>
+<path d="M1217,500 L1217,580" fill="none" stroke="#00000045" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1217,500 L1217,580" fill="none" stroke="#d62728" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1206" y="580" width="22" height="22" rx="3" fill="#c33"/>
+<line x1="1189" y1="563" x2="1245" y2="619" stroke="#c0392b" stroke-width="6" stroke-linecap="round"/><line x1="1245" y1="563" x2="1189" y2="619" stroke="#c0392b" stroke-width="6" stroke-linecap="round"/>
+<rect x="1159.345" y="640.5" width="165.31" height="24.5" rx="6" fill="#fffdf5" stroke="#c0392b" stroke-width="1.4" opacity="0.97"/>
+<text x="1242" y="658" font-size="13.5" text-anchor="middle" fill="#c0392b" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">리드 A를 a21에서 뺀다</text>
+<text x="1242" y="682" font-size="12" text-anchor="middle" fill="#c0392b" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" >(전원만 끄지 말고 선을 뺀다)</text>
+<rect x="1380" y="360" width="420" height="450" rx="12" fill="#fff" stroke="#bdb6a6" stroke-width="1.5"/>
+<text x="1400" y="392" font-size="17" text-anchor="start" fill="#222" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">시험 (COM17)</text>
+<text x="1402" y="426" font-size="14" text-anchor="start" fill="#1f4f9e" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">1. ssr_blink.py COM17 1</text>
+<text x="1420" y="448" font-size="13.5" text-anchor="start" fill="#333" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" >→ 2초 켜짐 · 2초 꺼짐 반복</text>
+<text x="1402" y="484" font-size="14" text-anchor="start" fill="#1f4f9e" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">2. ladder_test.py COM17 1</text>
+<text x="1420" y="506" font-size="13.5" text-anchor="start" fill="#333" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" >→ 단계가 내려갈수록 어두워짐</text>
+<text x="1402" y="542" font-size="14" text-anchor="start" fill="#1f4f9e" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">3. 1번이 켜진 순간 D9 선을 a3에서 뽑기</text>
+<text x="1420" y="564" font-size="13.5" text-anchor="start" fill="#333" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" >→ 바로 꺼짐 (하드웨어 차단)</text>
+<text x="1400" y="606" font-size="15" text-anchor="start" fill="#222" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">강도 단계별 LED 전류 (대략)</text>
+<circle cx="1420" cy="629" r="10" fill="#ff5a4a" opacity="1.0" stroke="#a11"/>
+<text x="1442" y="634" font-size="13.5" text-anchor="start" fill="#222" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">강도 3</text>
+<text x="1520" y="634" font-size="13.5" text-anchor="start" fill="#555" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" >9mA</text>
+<text x="1600" y="634" font-size="13.5" text-anchor="start" fill="#333" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" >밝음</text>
+<circle cx="1420" cy="659" r="10" fill="#ff5a4a" opacity="0.516" stroke="#a11"/>
+<text x="1442" y="664" font-size="13.5" text-anchor="start" fill="#222" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">강도 2</text>
+<text x="1520" y="664" font-size="13.5" text-anchor="start" fill="#555" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" >4mA</text>
+<text x="1600" y="664" font-size="13.5" text-anchor="start" fill="#333" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" >조금 어두움</text>
+<circle cx="1420" cy="689" r="10" fill="#ff5a4a" opacity="0.33999999999999997" stroke="#a11"/>
+<text x="1442" y="694" font-size="13.5" text-anchor="start" fill="#222" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">강도 1</text>
+<text x="1520" y="694" font-size="13.5" text-anchor="start" fill="#555" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" >2mA</text>
+<text x="1600" y="694" font-size="13.5" text-anchor="start" fill="#333" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" >더 어두움</text>
+<circle cx="1420" cy="719" r="10" fill="#ff5a4a" opacity="0.2872" stroke="#a11"/>
+<text x="1442" y="724" font-size="13.5" text-anchor="start" fill="#222" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">강도 0</text>
+<text x="1520" y="724" font-size="13.5" text-anchor="start" fill="#555" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" >1.7mA</text>
+<text x="1600" y="724" font-size="13.5" text-anchor="start" fill="#333" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" >희미하지만 보임</text>
+<text x="1400" y="764" font-size="12.5" text-anchor="start" fill="#555" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" >사다리를 아직 안 꽂았으면</text>
+<text x="1400" y="784" font-size="12.5" text-anchor="start" fill="#555" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" >a26 대신 a20에 꽂는다 (게이팅만 시험)</text>
+<rect x="40" y="1000" width="1760" height="130" rx="12" fill="#fff4f2" stroke="#c0392b" stroke-width="2"/>
+<text x="62" y="1034" font-size="17" text-anchor="start" fill="#c0392b" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">끝나면 TENS를 다시 꽂기 전에 반드시</text>
+<text x="80" y="1066" font-size="15" text-anchor="start" fill="#333" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" >☐  a21, a26에 꽂은 점퍼선 2개를 뺐다</text>
+<text x="80" y="1090" font-size="15" text-anchor="start" fill="#333" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" >☐  위 + 레일 3열, 위 − 레일 5열에 꽂은 선을 뺐다</text>
+<text x="80" y="1114" font-size="15" text-anchor="start" fill="#333" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">☐  330Ω과 LED를 치웠다  →  그다음에 리드 A를 a21에 꽂는다</text>
+<text x="1770" y="1066" font-size="13.5" text-anchor="end" fill="#c0392b" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">우노 선이 TENS 구멍에 남은 채로 TENS를 연결하면</text>
+<text x="1770" y="1090" font-size="13.5" text-anchor="end" fill="#c0392b" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">PC와 몸이 전기적으로 이어진다</text>
+</svg>
