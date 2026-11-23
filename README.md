@@ -83,6 +83,7 @@
 | [breadboard_830_perf.png](docs/breadboard_830_perf.png) | 출력부를 만능기판으로 옮긴 뒤의 브레드보드 (구상안) |
 | [wearable_layout.png](docs/wearable_layout.png) | 착용 배치 구상도: 선 다발 경로, 밴드 고정, IMU 절연 |
 | [pad_placement.png](docs/pad_placement.png) | 전극 패드 붙이는 위치 |
+| [ladder_probe.png](docs/ladder_probe.png) | 사다리 경로에서 끊긴 곳 찾기 (LED를 탐침으로) |
 | [led_test_uno.png](docs/led_test_uno.png) | 우노 5V로 하는 LED 시험 배선 (a21 · a26, TENS 리드선은 뺀 상태) |
 | [probe_a20_a21.png](docs/probe_a20_a21.png) | 멀티미터로 PhotoMOS 확인하는 법 |
 

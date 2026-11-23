@@ -1,0 +1,196 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1760" height="1060" viewBox="0 0 1760 1060">
+<defs><filter id="sh" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-opacity="0.25"/></filter><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#c4560f"/></marker></defs>
+<rect width="1760" height="1060" fill="#e9e6df"/>
+<text x="40" y="48" font-size="27" text-anchor="start" fill="#222" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">사다리 경로에서 끊긴 곳 찾기 — LED를 탐침으로 쓴다</text>
+<text x="40" y="78" font-size="15" text-anchor="start" fill="#555" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" >a20↔a21 점퍼는 빼고, 파란 선(LED 짧은 다리 쪽)을 ① → ② → ③ → ④ 순서로 옮겨 꽂는다. 켜지는 곳과 안 켜지는 곳 사이가 끊긴 곳.</text>
+<rect x="90" y="250" width="864" height="440" rx="14" fill="#f7f5ef" stroke="#cfc9bb" stroke-width="2" filter="url(#sh)"/>
+<rect x="100" y="650" width="844" height="22" rx="4" fill="#dcd6c8"/>
+<text x="584" y="666" font-size="12" text-anchor="middle" fill="#8a8473" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" >가운데 홈 (아래쪽 f~j는 생략)</text>
+<rect x="192" y="306" width="40" height="328" rx="10" fill="#ff8a3d18" stroke="#ff8a3d88" stroke-width="1.5" stroke-dasharray="5,4"/>
+<rect x="378" y="306" width="40" height="328" rx="10" fill="#ff8a3d18" stroke="#ff8a3d88" stroke-width="1.5" stroke-dasharray="5,4"/>
+<rect x="440" y="306" width="40" height="328" rx="10" fill="#ff8a3d18" stroke="#ff8a3d88" stroke-width="1.5" stroke-dasharray="5,4"/>
+<rect x="564" y="306" width="40" height="328" rx="10" fill="#ff8a3d18" stroke="#ff8a3d88" stroke-width="1.5" stroke-dasharray="5,4"/>
+<rect x="750" y="306" width="40" height="328" rx="10" fill="#ff8a3d18" stroke="#ff8a3d88" stroke-width="1.5" stroke-dasharray="5,4"/>
+<rect x="143" y="323" width="14" height="14" rx="3" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="143" y="393" width="14" height="14" rx="3" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="143" y="463" width="14" height="14" rx="3" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="143" y="533" width="14" height="14" rx="3" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="143" y="603" width="14" height="14" rx="3" fill="#3b3b3b" stroke="#9b9586"/>
+<text x="150" y="282" font-size="15" text-anchor="middle" fill="#8a8473" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" >16</text>
+<rect x="205" y="323" width="14" height="14" rx="3" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="205" y="393" width="14" height="14" rx="3" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="205" y="463" width="14" height="14" rx="3" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="205" y="533" width="14" height="14" rx="3" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="205" y="603" width="14" height="14" rx="3" fill="#3b3b3b" stroke="#9b9586"/>
+<text x="212" y="282" font-size="15" text-anchor="middle" fill="#c4560f" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">17</text>
+<rect x="267" y="323" width="14" height="14" rx="3" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="267" y="393" width="14" height="14" rx="3" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="267" y="463" width="14" height="14" rx="3" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="267" y="533" width="14" height="14" rx="3" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="267" y="603" width="14" height="14" rx="3" fill="#3b3b3b" stroke="#9b9586"/>
+<text x="274" y="282" font-size="15" text-anchor="middle" fill="#8a8473" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" >18</text>
+<rect x="329" y="323" width="14" height="14" rx="3" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="329" y="393" width="14" height="14" rx="3" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="329" y="463" width="14" height="14" rx="3" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="329" y="533" width="14" height="14" rx="3" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="329" y="603" width="14" height="14" rx="3" fill="#3b3b3b" stroke="#9b9586"/>
+<text x="336" y="282" font-size="15" text-anchor="middle" fill="#8a8473" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" >19</text>
+<rect x="391" y="323" width="14" height="14" rx="3" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="391" y="393" width="14" height="14" rx="3" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="391" y="463" width="14" height="14" rx="3" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="391" y="533" width="14" height="14" rx="3" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="391" y="603" width="14" height="14" rx="3" fill="#3b3b3b" stroke="#9b9586"/>
+<text x="398" y="282" font-size="15" text-anchor="middle" fill="#c4560f" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">20</text>
+<rect x="453" y="323" width="14" height="14" rx="3" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="453" y="393" width="14" height="14" rx="3" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="453" y="463" width="14" height="14" rx="3" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="453" y="533" width="14" height="14" rx="3" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="453" y="603" width="14" height="14" rx="3" fill="#3b3b3b" stroke="#9b9586"/>
+<text x="460" y="282" font-size="15" text-anchor="middle" fill="#c4560f" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">21</text>
+<rect x="515" y="323" width="14" height="14" rx="3" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="515" y="393" width="14" height="14" rx="3" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="515" y="463" width="14" height="14" rx="3" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="515" y="533" width="14" height="14" rx="3" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="515" y="603" width="14" height="14" rx="3" fill="#3b3b3b" stroke="#9b9586"/>
+<text x="522" y="282" font-size="15" text-anchor="middle" fill="#8a8473" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" >22</text>
+<rect x="577" y="323" width="14" height="14" rx="3" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="577" y="393" width="14" height="14" rx="3" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="577" y="463" width="14" height="14" rx="3" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="577" y="533" width="14" height="14" rx="3" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="577" y="603" width="14" height="14" rx="3" fill="#3b3b3b" stroke="#9b9586"/>
+<text x="584" y="282" font-size="15" text-anchor="middle" fill="#c4560f" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">23</text>
+<rect x="639" y="323" width="14" height="14" rx="3" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="639" y="393" width="14" height="14" rx="3" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="639" y="463" width="14" height="14" rx="3" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="639" y="533" width="14" height="14" rx="3" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="639" y="603" width="14" height="14" rx="3" fill="#3b3b3b" stroke="#9b9586"/>
+<text x="646" y="282" font-size="15" text-anchor="middle" fill="#8a8473" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" >24</text>
+<rect x="701" y="323" width="14" height="14" rx="3" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="701" y="393" width="14" height="14" rx="3" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="701" y="463" width="14" height="14" rx="3" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="701" y="533" width="14" height="14" rx="3" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="701" y="603" width="14" height="14" rx="3" fill="#3b3b3b" stroke="#9b9586"/>
+<text x="708" y="282" font-size="15" text-anchor="middle" fill="#8a8473" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" >25</text>
+<rect x="763" y="323" width="14" height="14" rx="3" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="763" y="393" width="14" height="14" rx="3" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="763" y="463" width="14" height="14" rx="3" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="763" y="533" width="14" height="14" rx="3" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="763" y="603" width="14" height="14" rx="3" fill="#3b3b3b" stroke="#9b9586"/>
+<text x="770" y="282" font-size="15" text-anchor="middle" fill="#c4560f" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">26</text>
+<rect x="825" y="323" width="14" height="14" rx="3" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="825" y="393" width="14" height="14" rx="3" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="825" y="463" width="14" height="14" rx="3" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="825" y="533" width="14" height="14" rx="3" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="825" y="603" width="14" height="14" rx="3" fill="#3b3b3b" stroke="#9b9586"/>
+<text x="832" y="282" font-size="15" text-anchor="middle" fill="#8a8473" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" >27</text>
+<rect x="887" y="323" width="14" height="14" rx="3" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="887" y="393" width="14" height="14" rx="3" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="887" y="463" width="14" height="14" rx="3" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="887" y="533" width="14" height="14" rx="3" fill="#3b3b3b" stroke="#9b9586"/>
+<rect x="887" y="603" width="14" height="14" rx="3" fill="#3b3b3b" stroke="#9b9586"/>
+<text x="894" y="282" font-size="15" text-anchor="middle" fill="#8a8473" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" >28</text>
+<text x="112" y="335" font-size="15" text-anchor="middle" fill="#8a8473" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">a</text>
+<text x="112" y="405" font-size="15" text-anchor="middle" fill="#8a8473" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">b</text>
+<text x="112" y="475" font-size="15" text-anchor="middle" fill="#8a8473" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">c</text>
+<text x="112" y="545" font-size="15" text-anchor="middle" fill="#8a8473" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">d</text>
+<text x="112" y="615" font-size="15" text-anchor="middle" fill="#8a8473" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">e</text>
+<rect x="190" y="618" width="106" height="70" rx="5" fill="#1c1c1c" filter="url(#sh)"/>
+<text x="243.0" y="660" font-size="14" text-anchor="middle" fill="#ffb070" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">LA</text>
+<rect x="206" y="604" width="12" height="18" fill="#ccc" stroke="#555"/>
+<rect x="268" y="604" width="12" height="18" fill="#ccc" stroke="#555"/>
+<rect x="376" y="618" width="106" height="70" rx="5" fill="#1c1c1c" filter="url(#sh)"/>
+<text x="429.0" y="660" font-size="14" text-anchor="middle" fill="#ffb070" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">게이팅</text>
+<rect x="392" y="604" width="12" height="18" fill="#ccc" stroke="#555"/>
+<rect x="454" y="604" width="12" height="18" fill="#ccc" stroke="#555"/>
+<rect x="748" y="618" width="106" height="70" rx="5" fill="#1c1c1c" filter="url(#sh)"/>
+<text x="801.0" y="660" font-size="14" text-anchor="middle" fill="#ffb070" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">LB</text>
+<rect x="764" y="604" width="12" height="18" fill="#ccc" stroke="#555"/>
+<rect x="826" y="604" width="12" height="18" fill="#ccc" stroke="#555"/>
+<line x1="212" y1="400" x2="398" y2="400" stroke="#999" stroke-width="4"/>
+<rect x="265.0" y="386" width="80" height="28" rx="12" fill="#8ec2e6" stroke="#4f7fa3" stroke-width="2"/>
+<text x="305.0" y="406" font-size="14" text-anchor="middle" fill="#12324a" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">470Ω R1</text>
+<circle cx="212" cy="400" r="7" fill="#d9d9d9" stroke="#555" stroke-width="1.5"/>
+<circle cx="398" cy="400" r="7" fill="#d9d9d9" stroke="#555" stroke-width="1.5"/>
+<line x1="584" y1="400" x2="770" y2="400" stroke="#999" stroke-width="4"/>
+<rect x="637.0" y="386" width="80" height="28" rx="12" fill="#8ec2e6" stroke="#4f7fa3" stroke-width="2"/>
+<text x="677.0" y="406" font-size="14" text-anchor="middle" fill="#12324a" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">1kΩ R2</text>
+<circle cx="584" cy="400" r="7" fill="#d9d9d9" stroke="#555" stroke-width="1.5"/>
+<circle cx="770" cy="400" r="7" fill="#d9d9d9" stroke="#555" stroke-width="1.5"/>
+<line x1="274" y1="470" x2="398" y2="470" stroke="#00000045" stroke-width="12" stroke-linecap="round"/>
+<line x1="274" y1="470" x2="398" y2="470" stroke="#333" stroke-width="8" stroke-linecap="round"/>
+<rect x="268" y="464" width="12" height="12" rx="2" fill="#ccc" stroke="#555"/>
+<rect x="392" y="464" width="12" height="12" rx="2" fill="#ccc" stroke="#555"/>
+<line x1="584" y1="470" x2="832" y2="470" stroke="#00000045" stroke-width="12" stroke-linecap="round"/>
+<line x1="584" y1="470" x2="832" y2="470" stroke="#1d8a6a" stroke-width="8" stroke-linecap="round"/>
+<rect x="578" y="464" width="12" height="12" rx="2" fill="#ccc" stroke="#555"/>
+<rect x="826" y="464" width="12" height="12" rx="2" fill="#ccc" stroke="#555"/>
+<line x1="212" y1="330" x2="584" y2="330" stroke="#00000045" stroke-width="12" stroke-linecap="round"/>
+<line x1="212" y1="330" x2="584" y2="330" stroke="#f4f4f4" stroke-width="8" stroke-linecap="round"/>
+<rect x="206" y="324" width="12" height="12" rx="2" fill="#ccc" stroke="#555"/>
+<rect x="578" y="324" width="12" height="12" rx="2" fill="#ccc" stroke="#555"/>
+<rect x="272.22" y="291" width="251.56" height="24" rx="6" fill="#fffdf5" stroke="#b02a1f" stroke-width="1.5"/>
+<text x="398.0" y="308" font-size="13" text-anchor="middle" fill="#b02a1f" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">흰 점퍼 a17↔a23: 끊김 없는 한 가닥</text>
+<path d="M770,330 L770,230 L810,210" fill="none" stroke="#7b4a1e" stroke-width="8" stroke-linecap="round"/>
+<rect x="812" y="188" width="171.48" height="24" rx="6" fill="#fffdf5" stroke="#7b4a1e" stroke-width="1.5"/>
+<text x="820" y="205" font-size="13" text-anchor="start" fill="#7b4a1e" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">갈색 선 → GND (− 레일)</text>
+<rect x="764" y="324" width="12" height="12" rx="2" fill="#ccc" stroke="#555"/>
+<path d="M460,570 L398,570 L398,426 L212,426 L212,356 L584,356 L584,426 L770,426 L792,426 L792,570" fill="none" stroke="#c4560f" stroke-width="3" stroke-dasharray="9,6" marker-end="url(#ar)" opacity="0.85"/>
+<rect x="246.92000000000002" y="711" width="670.16" height="24" rx="6" fill="#fffdf5" stroke="#c4560f" stroke-width="1.5"/>
+<text x="582.0" y="728" font-size="13" text-anchor="middle" fill="#c4560f" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">주황 점선 = 원래 전류 길: a21 → 게이팅 → 20열 → R1 → 17열 → 흰 점퍼 → 23열 → R2 → 26열 → GND</text>
+<circle cx="770" cy="540" r="20" fill="none" stroke="#1f5fd6" stroke-width="4"/>
+<circle cx="796" cy="516" r="15" fill="#1f5fd6"/>
+<text x="796" y="522" font-size="15" text-anchor="middle" fill="#fff" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">①</text>
+<circle cx="584" cy="540" r="20" fill="none" stroke="#1f5fd6" stroke-width="4"/>
+<circle cx="610" cy="516" r="15" fill="#1f5fd6"/>
+<text x="610" y="522" font-size="15" text-anchor="middle" fill="#fff" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">②</text>
+<circle cx="212" cy="540" r="20" fill="none" stroke="#1f5fd6" stroke-width="4"/>
+<circle cx="238" cy="516" r="15" fill="#1f5fd6"/>
+<text x="238" y="522" font-size="15" text-anchor="middle" fill="#fff" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">③</text>
+<circle cx="398" cy="540" r="20" fill="none" stroke="#1f5fd6" stroke-width="4"/>
+<circle cx="424" cy="516" r="15" fill="#1f5fd6"/>
+<text x="424" y="522" font-size="15" text-anchor="middle" fill="#fff" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">④</text>
+<path d="M212,540 C212,720 10,700 -20,800" fill="none" stroke="#00000040" stroke-width="11" stroke-linecap="round"/>
+<path d="M212,540 C212,720 10,700 -20,800" fill="none" stroke="#1f5fd6" stroke-width="7" stroke-linecap="round"/>
+<rect x="205" y="533" width="14" height="14" rx="2" fill="#ccc" stroke="#555"/>
+<rect x="22" y="813" width="287.18" height="24" rx="6" fill="#fffdf5" stroke="#1f5fd6" stroke-width="1.5"/>
+<text x="30" y="830" font-size="13" text-anchor="start" fill="#1f5fd6" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">파란 선 = LED 짧은 다리 쪽 (예: ③ 위치)</text>
+<text x="38" y="856" font-size="12.5" text-anchor="start" fill="#555" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" >5V → 330Ω → LED 긴 다리 쪽은 그대로</text>
+<rect x="1004" y="120" width="726" height="600" rx="12" fill="#fff" stroke="#bdb6a6" stroke-width="1.5"/>
+<text x="1024" y="154" font-size="17" text-anchor="start" fill="#222" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">파란 선을 옮겨 꽂는 순서</text>
+<circle cx="1038" cy="191" r="15" fill="#1f5fd6"/>
+<text x="1038" y="197" font-size="15" text-anchor="middle" fill="#fff" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">①</text>
+<text x="1066" y="196" font-size="15" text-anchor="start" fill="#222" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">d26 에 꽂기</text>
+<text x="1174" y="196" font-size="13.5" text-anchor="start" fill="#555" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" >(갈색 선 → GND)</text>
+<text x="1066" y="222" font-size="13.5" text-anchor="start" fill="#555" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" >안 켜지면 →</text>
+<text x="1154" y="222" font-size="13.5" text-anchor="start" fill="#b02a1f" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">a26의 갈색 선이 GND에 안 이어짐</text>
+<circle cx="1038" cy="265" r="15" fill="#1f5fd6"/>
+<text x="1038" y="271" font-size="15" text-anchor="middle" fill="#fff" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">②</text>
+<text x="1066" y="270" font-size="15" text-anchor="start" fill="#222" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">d23 에 꽂기</text>
+<text x="1174" y="270" font-size="13.5" text-anchor="start" fill="#555" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" >(R2 1kΩ → ①)</text>
+<text x="1066" y="296" font-size="13.5" text-anchor="start" fill="#555" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" >안 켜지면 →</text>
+<text x="1154" y="296" font-size="13.5" text-anchor="start" fill="#b02a1f" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">R2 다리가 b23 · b26에 덜 들어감</text>
+<circle cx="1038" cy="339" r="15" fill="#1f5fd6"/>
+<text x="1038" y="345" font-size="15" text-anchor="middle" fill="#fff" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">③</text>
+<text x="1066" y="344" font-size="15" text-anchor="start" fill="#222" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">d17 에 꽂기</text>
+<text x="1174" y="344" font-size="13.5" text-anchor="start" fill="#555" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" >(흰 점퍼 → ②)</text>
+<text x="1066" y="370" font-size="13.5" text-anchor="start" fill="#555" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" >안 켜지면 →</text>
+<text x="1154" y="370" font-size="13.5" text-anchor="start" fill="#b02a1f" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">흰 점퍼 a17↔a23 (가장 의심)</text>
+<circle cx="1038" cy="413" r="15" fill="#1f5fd6"/>
+<text x="1038" y="419" font-size="15" text-anchor="middle" fill="#fff" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">④</text>
+<text x="1066" y="418" font-size="15" text-anchor="start" fill="#222" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">d20 에 꽂기</text>
+<text x="1174" y="418" font-size="13.5" text-anchor="start" fill="#555" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" >(R1 470Ω → ③)</text>
+<text x="1066" y="444" font-size="13.5" text-anchor="start" fill="#555" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" >안 켜지면 →</text>
+<text x="1154" y="444" font-size="13.5" text-anchor="start" fill="#b02a1f" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">R1 다리가 b17 · b20에 덜 들어감</text>
+<text x="1024" y="498" font-size="13" text-anchor="start" fill="#555" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" >같은 세로줄 a~e는 한 점이라 a, c, d 아무 구멍이나 된다.</text>
+<text x="1024" y="522" font-size="13" text-anchor="start" fill="#555" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" >뒤로 갈수록 저항이 늘어 조금씩 어두워지는 건 정상.</text>
+<text x="1024" y="546" font-size="13" text-anchor="start" fill="#555" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" >밝은 곳에서는 손으로 그늘을 만들어 본다 (약 1.7mA까지 내려감).</text>
+<text x="1024" y="584" font-size="15" text-anchor="start" fill="#222" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">고치는 법</text>
+<text x="1024" y="612" font-size="13.5" text-anchor="start" fill="#333" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" >흰 점퍼: 두 가닥을 꼬아 이은 것이면 빼고,</text>
+<text x="1024" y="636" font-size="13.5" text-anchor="start" fill="#333" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" >         a17 ↔ a23을 점퍼선 한 가닥으로 다시 잇는다</text>
+<text x="1024" y="660" font-size="13.5" text-anchor="start" fill="#333" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" >저항: 다리를 끝까지 눌러 꽂는다 (b줄 정확히)</text>
+<text x="1024" y="684" font-size="13.5" text-anchor="start" fill="#333" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" >갈색 선: − 레일 쪽 끝이 빠지지 않았는지</text>
+<rect x="40" y="930" width="1680" height="100" rx="12" fill="#fff4f2" stroke="#c0392b" stroke-width="2"/>
+<text x="62" y="964" font-size="16" text-anchor="start" fill="#c0392b" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">찾아서 고친 뒤</text>
+<text x="62" y="992" font-size="14" text-anchor="start" fill="#333" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" >파란 선을 다시 a21에 꽂고 python tools\ssr_blink.py COM18 1 → 2초 켜짐 · 2초 꺼짐이면 통과. 다음은 ladder_test.py COM18 1</text>
+<text x="62" y="1016" font-size="14" text-anchor="start" fill="#c0392b" font-family="Malgun Gothic, Apple SD Gothic Neo, WenQuanYi Zen Hei, sans-serif" font-weight="700">a20↔a21을 이어 본 점퍼가 남아 있지 않은지 꼭 확인 (남아 있으면 게이팅이 없는 상태)</text>
+</svg>
