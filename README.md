@@ -2,7 +2,7 @@
 
 > 사용자의 근육을 액추에이터로 쓰는 햅틱 인터페이스. 상용 저주파 자극기(TENS)의 출력을 절연 게이팅 회로로 제어해, 가상 총을 쏠 때는 손목이 튕기는 **반동**을, 가상 물체를 들 때는 팔이 아래로 끌리는 **무게감**을 만든다.
 
-처음이라면 [INTRODUCTION.md](INTRODUCTION.md)부터 읽는다.
+처음이라면 [INTRODUCTION.md](INTRODUCTION.md)부터 읽는다. 작업을 이어받는다면 [HANDOFF.md](HANDOFF.md)(현재 상태와 남은 일)부터.
 
 ![배선도](docs/wiring_ch1_uno.png)
 
