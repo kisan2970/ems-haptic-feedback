@@ -13,21 +13,23 @@ Serial port;
 final String PORT_NAME = "COM11";        // 우노 포트. 바뀌면 콘솔의 목록 보고 수정
 
 // ---- 반동 파라미터 ----
-final int   RECOIL_MS   = 120;           // 총 반동 길이
-final int   RECOIL_CH   = 1;             // 손목 신전근
+final int   RECOIL_MS   = 300;           // 총 반동 길이
+final int   EMS_CH      = 2;             // 지금 TENS가 물린 기판 채널 (1 또는 2). CH1으로 옮기면 1로
+final int   RECOIL_CH   = EMS_CH;
 // ---- 벽 매핑 ----
 final float V_MAX = 3.0, GAMMA = 0.7, LEAD_S = 0.05, WALL_X = 0.72;
 final int   T_MIN = 60, T_MAX = 220, REFRACT_MS = 300;
 // ---- 들기 ----
 // 무게 단계: {EMS 채널 마스크, 시각 추종 계수(작을수록 손이 늦게 따라옴 = 무겁게 보임)}
 final String[] W_NAME = { "가벼움", "보통", "무거움" };
-final int[]    W_MASK = { 0, 1, 3 };      // 0 = 자극 없음, 1 = CH1, 3 = CH1 + CH2(삼두근)
+final int[]    W_MASK = { 0, EMS_CH, EMS_CH };   // 0 = 자극 없음. 채널 하나만 쓰는 동안 보통·무거움은 강도 단계(-/=)와 화면으로 구분
 final float[]  W_FOLLOW = { 0.45, 0.18, 0.07 };
 final float PITCH_MIN = -50, PITCH_MAX = 50;
 // ---- 공 비교 ----
-final int   HEAVY_MASK = 1;               // 지금은 CH1만. CH2(삼두근)를 붙이면 3으로 바꾸면 더 무거워짐
+final int   HEAVY_MASK = EMS_CH;          // 채널 둘 다 쓰게 되면 3
 final float BALL_FOLLOW_LIGHT = 0.45, BALL_FOLLOW_HEAVY = 0.07;
 final float[] BALL_X = { 330, 670 };
+final float HOLD_MAX_S = 10.0;            // 펌웨어 MAX_HOLD_MS와 같게
 
 int mode = 1;                // 1 총, 2 들기, 3 벽, 4 공 비교
 int ballHeld = -1, heavyIdx = 1, holdStart = 0;
@@ -146,9 +148,9 @@ void drawBalls() {
     textAlign(LEFT);
   }
   if (ballHeld >= 0) {
-    float left = max(0, 5.0 - (millis() - holdStart) / 1000.0);
-    fill(80); rect(40, 120, 200, 12, 6); fill(left < 1.5 ? color(230, 90, 70) : color(120, 200, 140)); rect(40, 120, 200 * left / 5.0, 12, 6);
-    fill(220); textSize(14); text("들고 있는 시간 (최대 5초)", 250, 131);
+    float left = max(0, HOLD_MAX_S - (millis() - holdStart) / 1000.0);
+    fill(80); rect(40, 120, 200, 12, 6); fill(left < 1.5 ? color(230, 90, 70) : color(120, 200, 140)); rect(40, 120, 200 * left / HOLD_MAX_S, 12, 6);
+    fill(220); textSize(14); text("들고 있는 시간 (최대 " + int(HOLD_MAX_S) + "초)", 250, 131);
   }
   fill(255); textSize(16);
   text("공 클릭 = 들기/내려놓기   H = 섞기   J/K = 답(공1/공2가 무겁다)   V = 정답 보기   L = 화면 지연 " + (ballVisualLag ? "켬" : "끔"), 40, height - 60);
@@ -195,7 +197,7 @@ void updateWall() {
     if (t - lastTrig > REFRACT_MS) {
       float vn = constrain(handV / V_MAX, 0, 1);
       int dur = round(T_MIN + (T_MAX - T_MIN) * pow(vn, GAMMA));
-      send("T,1," + dur + ",100,0"); lastTrig = t;
+      send("T," + EMS_CH + "," + dur + ",100,0"); lastTrig = t;
     }
   } else if (inside && depth < -0.03) inside = false;
 }
@@ -241,7 +243,7 @@ void keyPressed() {
     level = constrain(level + (key == '=' ? 1 : -1), 0, 3);
     send("L,1," + level); send("L,2," + level);
   }
-  else if (key == 't' || key == 'T') send("T,1,100,100,0");
+  else if (key == 't' || key == 'T') send("T," + EMS_CH + ",100,100,0");
   else if (key == 'f' || key == 'F') { if (mode == 1) fireGun(); }
   else if (key == 'p' || key == 'P') { if (mode == 2) toggleHold(); }
   else if (key == 'z' || key == 'Z') weight = 0;
